@@ -5,7 +5,7 @@
     "type": "library",
     "license": "GPL-3.0-or-later",
     "authors": [{
-        "name": "Konstantin Atanasov",
+        "name": "Intersoft Ltd",
         "email": "info@arikaim.com",
         "homepage": "http://arikaim.com"
     }],
@@ -16,7 +16,7 @@
         "arikaim/collection": "^1.0.0",
         "arikaim/http": "^1.0.0",
         "arikaim/utils": "^1.0.0",
-        "twig/twig": "3.19.0",
+        "twig/twig": "3.31.1",
         "erusev/parsedown": "^1.7"
     },
     "autoload": {       
