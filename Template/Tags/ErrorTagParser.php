@@ -32,7 +32,7 @@ class ErrorTagParser extends AbstractTokenParser
         // tag params
         $nodes = [];
         if ($stream->test(Token::STRING_TYPE)) {
-            $nodes['message'] = $this->parser->getExpressionParser()->parseExpression();
+            $nodes['message'] = $this->parser->parseExpression();
             $nodes['message'] = $nodes['message'] ?? '';
         }
         $stream->expect(Token::BLOCK_END_TYPE);
