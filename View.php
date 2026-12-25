@@ -31,21 +31,21 @@ class View implements ViewInterface
         Access,
         ThemeGlobals;
 
-    const COMPONENT_ERROR_NAME           = 'semantic~message.error';
+    const COMPONENT_ERROR_NAME           = 'system:alert.error';
     const ACCESS_DENIED_ERROR_CODE       = 'ACCESS_DENIED';
     const NOT_VALID_COMPONENT_ERROR_CODE = 'NOT_VALID_COMPONENT';
    
     /**
      * Template loader
      *
-     * @var Twig\Loader\FilesystemLoader|null
+     * @var \Twig\Loader\LoaderInterface|null
      */
     private $loader = null;
     
     /**
      * Twig env
      *
-     * @var \Twig\Environment|null
+     * @var Environment|null
      */
     private $environment = null;
 
